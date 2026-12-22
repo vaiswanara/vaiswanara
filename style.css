@@ -224,3 +224,18 @@ button {
     }
     .nav-overlay.show { display: block; }
 }
+
+/* Subtle improvements: plain white, black text, minimum graphics */
+body{color:#000;line-height:1.8}
+p,li{line-height:1.8}
+.site-footer{max-width:800px;margin:32px auto 8px;padding:16px 15px;border-top:1px solid #ccc;text-align:center;font-size:.95rem;color:#000}
+.site-footer a{color:#000;text-decoration:underline;margin:0 10px;word-break:normal}
+.home-logo{width:140px !important}
+@media(max-width:480px){.home-logo{width:110px !important}}
+.tagline{text-align:center;margin:6px 0 0;color:#000;font-size:1rem}
+.info-card{border:1px solid #ccc;border-radius:8px;padding:16px 18px;margin:22px 0;background:#fff}
+.info-card h3{margin:0 0 10px;text-align:left}
+.info-card ul{margin:0;padding-left:20px}
+.apps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:14px 0}
+.apps-grid a{border:1px solid #ccc;border-radius:8px;padding:14px 8px;text-align:center;color:#000;text-decoration:none;word-break:normal;background:#fff}
+.apps-grid .app-icon{display:block;font-size:1.4rem;margin-bottom:6px}
