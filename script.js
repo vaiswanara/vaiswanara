@@ -1,22 +1,21 @@
 document.addEventListener('DOMContentLoaded', function() {
+    var dropdown = document.getElementById('playlistDropdown');
+    var tableBody = document.getElementById('playlistTableBody');
+    if (!dropdown || !tableBody) return;
     fetch('links.txt')
         .then(response => response.text())
         .then(data => {
             const rows = data.trim().split('\n').slice(1).map(row => row.split(',').map(field => field.trim()));
             const playlists = [...new Set(rows.map(row => row[0]))];
-
-            const dropdown = document.getElementById('playlistDropdown');
             playlists.forEach(playlist => {
                 const option = document.createElement('option');
                 option.value = playlist;
                 option.textContent = playlist;
                 dropdown.appendChild(option);
             });
-
             dropdown.addEventListener('change', function() {
                 const selectedPlaylist = this.value;
                 const filteredRows = rows.filter(row => row[0] === selectedPlaylist);
-                const tableBody = document.getElementById('playlistTableBody');
                 tableBody.innerHTML = '';
                 filteredRows.forEach((row) => {
                     const tr = document.createElement('tr');
