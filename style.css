@@ -239,3 +239,11 @@ p,li{line-height:1.8}
 .apps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:14px 0}
 .apps-grid a{border:1px solid #ccc;border-radius:8px;padding:14px 8px;text-align:center;color:#000;text-decoration:none;word-break:normal;background:#fff}
 .apps-grid .app-icon{display:block;font-size:1.4rem;margin-bottom:6px}
+
+/* Header: logo left, name beside it, hamburger right */
+.site-header{display:flex;align-items:center;gap:12px;max-width:800px;margin:0 auto;padding-right:56px}
+.site-header .logo{width:56px !important;height:auto;margin:0;flex:0 0 auto}
+.site-header .site-title{text-align:left;margin:0}
+.site-header .site-title h1{text-align:left;margin:0;color:#000;font-size:1.5rem}
+.site-header .tagline{text-align:left;margin:2px 0 0;font-size:.9rem}
+@media(min-width:769px){.site-header{padding-right:0;justify-content:center}}
