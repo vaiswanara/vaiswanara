@@ -232,7 +232,6 @@ p,li{line-height:1.8}
 .site-footer a{color:#000;text-decoration:underline;margin:0 10px;word-break:normal}
 .home-logo{width:140px !important}
 @media(max-width:480px){.home-logo{width:110px !important}}
-.tagline{text-align:center;margin:6px 0 0;color:#000;font-size:1rem}
 .info-card{border:1px solid #ccc;border-radius:8px;padding:16px 18px;margin:22px 0;background:#fff}
 .info-card h3{margin:0 0 10px;text-align:left}
 .info-card ul{margin:0;padding-left:20px}
@@ -245,5 +244,4 @@ p,li{line-height:1.8}
 .site-header .logo{width:56px !important;height:auto;margin:0;flex:0 0 auto}
 .site-header .site-title{text-align:left;margin:0}
 .site-header .site-title h1{text-align:left;margin:0;color:#000;font-size:1.5rem}
-.site-header .tagline{text-align:left;margin:2px 0 0;font-size:.9rem}
-@media(min-width:769px){.site-header{padding-right:0;justify-content:center}}
+.site-header @media(min-width:769px){.site-header{padding-right:0;justify-content:center}}
