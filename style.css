@@ -1,161 +1,18 @@
-/* Global Styles for Android WebView Compatibility */
-* {
-    box-sizing: border-box;
-    -webkit-tap-highlight-color: transparent;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #ffffff;
-    margin: 0;
-    padding: 10px;
-    min-height: 100vh;
-    -webkit-text-size-adjust: 100%;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-}
-
-h1 {
-    text-align: center;
-    color: #333;
-    font-size: 1.5rem;
-}
-
-label {
-    display: block;
-    margin: 20px 0 10px;
-    font-weight: bold;
-    text-align: center;
-    font-size: 1rem;
-}
-
-select {
-    display: block;
-    margin: 0 auto 20px;
-    padding: 12px 15px;
-    font-size: 16px;
-    width: 90%;
-    max-width: 400px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    background-color: #fff;
-    min-height: 44px;
-    touch-action: manipulation;
-    -webkit-appearance: none;
-    appearance: none;
-}
-
-select:focus {
-    outline: none;
-    border-color: #007bff;
-}
-
-table {
-    width: 100%;
-    max-width: 100%;
-    margin: 20px auto;
-    border: 1px solid #ddd;
-    border-collapse: collapse;
-    background-color: #fff;
-    font-size: 0.95rem;
-}
-
-th, td {
-    padding: 12px 8px;
-    border: 1px solid #ddd;
-    text-align: center;
-    word-wrap: break-word;
-}
-
-th {
-    background-color: #f2f2f2;
-    color: #333;
-    font-weight: bold;
-}
-
-tr:nth-child(even) {
-    background-color: #f9f9f9;
-}
-
-tr:hover {
-    background-color: #f1f1f1;
-}
-
-a {
-    color: #007bff;
-    text-decoration: none;
-    word-break: break-all;
-}
-
-a:active {
-    color: #0056b3;
-}
-
-td:first-child {
-    text-align: left;
-}
-
-/* Mobile optimizations */
-@media (max-width: 480px) {
-    body {
-        padding: 8px;
-    }
-    
-    h1 {
-        font-size: 1.35rem;
-    }
-    
-    table, th, td {
-        font-size: 0.85rem;
-    }
-    
-    th, td {
-        padding: 10px 6px;
-    }
-    
-    select {
-        width: 95%;
-        font-size: 16px;
-        padding: 14px;
-    }
-    
-    label {
-        font-size: 0.95rem;
-    }
-}
-
-/* Tablet */
-@media (min-width: 481px) and (max-width: 768px) {
-    body {
-        padding: 12px;
-    }
-    
-    select {
-        width: 80%;
-    }
-}
-
-/* Horizontal scroll for table on small screens */
-.table-container {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    margin: 0 -10px;
-    padding: 0 10px;
-}
-
-/* Touch-friendly buttons and links */
-button, 
-a,
-select,
-input[type="submit"],
-input[type="button"] {
-    min-height: 44px;
-    touch-action: manipulation;
-}
-
-/* Prevent text selection on UI elements */
-.nav-menu,
-button {
-    -webkit-user-select: none;
-    user-select: none;
-}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff;color:#111;line-height:1.7}
+header{border-bottom:2px solid #b8860b;padding:16px;text-align:center}
+.brand{font-size:1.6rem;font-weight:700;color:#111;text-decoration:none}
+.tagline{margin:4px 0 12px;color:#555}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+nav a{color:#111;text-decoration:none;padding:8px 12px;border:1px solid #ddd;border-radius:999px}
+nav a:hover{border-color:#b8860b}
+.langs{margin-top:10px}.langs button{margin:0 3px;padding:6px 12px;border:1px solid #ccc;background:#fff;border-radius:999px;cursor:pointer}
+.langs button.active{background:#111;color:#fff}
+main{max-width:800px;margin:0 auto;padding:24px 16px}
+h1{font-size:1.8rem}h2{font-size:1.3rem}
+.btn{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;margin:4px 4px 4px 0}
+.btn.alt{background:#fff;color:#111;border:1px solid #111}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+td{border-bottom:1px solid #e5e5e5;padding:10px 8px;vertical-align:top}
+.card{border:1px solid #e5e5e5;border-radius:12px;padding:16px;margin:12px 0}
+footer{border-top:1px solid #e5e5e5;text-align:center;color:#555;padding:20px 16px;font-size:.95rem}
+@media(max-width:480px){h1{font-size:1.45rem}nav a{padding:7px 10px;font-size:.95rem}td{padding:8px 5px}}
