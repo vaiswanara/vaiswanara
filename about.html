@@ -3,11 +3,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vaiswanara — About Me</title>
 <meta name="description" content="Free Jyotisha, Bhagavad Gita and Vedic Psychology teaching by Srikanth Dharmavaram (Vaiswanara).">
+<link rel="icon" href="logo.jpeg">
 <link rel="stylesheet" href="style.css"></head><body>
-<header><a class="brand" href="index.html">🪔 Vaiswanara</a>
-<p class="tagline" data-i18n="tagline">Knowledge for Viveka, service and inner freedom</p>
-<nav><a href="index.html" data-i18n="nav_home">Home</a><a href="about.html" data-i18n="nav_about">About</a><a href="philosophy.html" data-i18n="nav_philosophy">Philosophy</a><a href="classes.html" data-i18n="nav_classes">Classes</a><a href="apps.html" data-i18n="nav_apps">Apps</a><a href="blog.html" data-i18n="nav_blog">Blog</a><a href="donate.html" data-i18n="nav_donate">Donate</a></nav>
-<div class="langs"><button data-lang="en">EN</button><button data-lang="te">తెలుగు</button><button data-lang="kn">ಕನ್ನಡ</button></div>
-</header><main><h1 data-i18n="about_title">About Me</h1><p data-i18n="about_t">I am Srikanth Dharmavaram (Vaiswanara), based in Bengaluru. For about 17 years I have been teaching Vedic Astrology and Psychology awareness, in Telugu and Kannada, as a service. Knowledge is meant to be shared freely.</p><p data-i18n="about_t2">My study rests on the Bhagavad Gita, Upanishads and the Tattvavada of Sri Madhvacharya, with regular Sandhyavandana in the Ashvalayana tradition.</p></main>
-<footer><p data-i18n="footer">Srikanth Dharmavaram (Vaiswanara) · Bengaluru</p><p data-i18n="free_note">All classes are free. No paid consultations, no donation pressure.</p></footer>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html"><img class="brand-logo" src="logo.jpeg" alt="Vaiswanara logo" width="44" height="44"><span class="brand-text"><span class="brand-name">Vaiswanara</span><span class="brand-tag" data-i18n="tagline">Knowledge for Viveka, service and inner freedom</span></span></a>
+<nav class="top-nav" aria-label="Main"><a href="index.html" data-i18n="nav_home">Home</a><a href="about.html" data-i18n="nav_about" class="active" aria-current="page">About</a><a href="philosophy.html" data-i18n="nav_philosophy">Philosophy</a><a href="classes.html" data-i18n="nav_classes">Classes</a><a href="apps.html" data-i18n="nav_apps">Apps</a><a href="blog.html" data-i18n="nav_blog">Blog</a><a href="donate.html" data-i18n="nav_donate">Donate</a></nav>
+<div class="header-langs"><div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="te">తెలుగు</button><button type="button" data-lang="kn">ಕನ್ನಡ</button></div></div>
+<button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+</div>
+</header>
+<div class="drawer-overlay" id="drawerOverlay" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Menu" hidden>
+<div class="drawer-head"><img src="logo.jpeg" alt="" width="40" height="40"><strong>Vaiswanara</strong><button type="button" class="drawer-close" id="drawerClose" aria-label="Close">×</button></div>
+<nav class="drawer-nav"><a href="index.html" data-i18n="nav_home">Home</a><a href="about.html" data-i18n="nav_about" class="active" aria-current="page">About</a><a href="philosophy.html" data-i18n="nav_philosophy">Philosophy</a><a href="classes.html" data-i18n="nav_classes">Classes</a><a href="apps.html" data-i18n="nav_apps">Apps</a><a href="blog.html" data-i18n="nav_blog">Blog</a><a href="donate.html" data-i18n="nav_donate">Donate</a></nav>
+<div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="te">తెలుగు</button><button type="button" data-lang="kn">ಕನ್ನಡ</button></div>
+<p class="drawer-note" data-i18n="free_note">All classes are free. No paid consultations, no donation pressure.</p>
+</aside>
+<main><section class="page-hero"><h1 data-i18n="about_title">About Me</h1></section><section class="section narrow"><div class="prose-card"><img class="about-logo" src="logo.jpeg" alt="Vaiswanara logo" width="160" height="160"><p data-i18n="about_t">I am Srikanth Dharmavaram (Vaiswanara), based in Bengaluru. For about 17 years I have been teaching Vedic Astrology and Psychology awareness, in Telugu and Kannada, as a service. Knowledge is meant to be shared freely.</p><p data-i18n="about_t2">My study rests on the Bhagavad Gita, Upanishads and the Tattvavada of Sri Madhvacharya, with regular Sandhyavandana in the Ashvalayana tradition.</p><p data-i18n="free_note">All classes are free. No paid consultations, no donation pressure.</p></div></section></main>
+<footer class="site-footer">
+<img class="footer-logo" src="logo.jpeg" alt="Vaiswanara logo" width="64" height="64">
+<p class="footer-motto">|| साधनात् साध्यते सर्वम् ||</p>
+<p data-i18n="footer">Srikanth Dharmavaram (Vaiswanara) · Bengaluru</p>
+<p data-i18n="free_note">All classes are free. No paid consultations, no donation pressure.</p>
+<p class="build">Preview build 2026.12.22-1</p>
+</footer>
 <script src="script.js"></script></body></html>
