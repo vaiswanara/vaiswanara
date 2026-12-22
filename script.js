@@ -31,3 +31,34 @@ document.addEventListener('DOMContentLoaded', function() {
         })
         .catch(error => console.error('Error fetching data:', error));
 });
+
+/* Hamburger menu (mobile only) */
+document.addEventListener('DOMContentLoaded', function () {
+    var nav = document.querySelector('.nav-menu');
+    if (!nav) return;
+    var btn = document.createElement('button');
+    btn.className = 'hamburger-btn';
+    btn.type = 'button';
+    btn.textContent = '\u2630';
+    btn.setAttribute('aria-label', 'Menu');
+    btn.setAttribute('aria-expanded', 'false');
+    var overlay = document.createElement('div');
+    overlay.className = 'nav-overlay';
+    document.body.appendChild(overlay);
+    nav.parentNode.insertBefore(btn, nav);
+    function closeMenu() {
+        nav.classList.remove('open');
+        overlay.classList.remove('show');
+        btn.textContent = '\u2630';
+        btn.setAttribute('aria-expanded', 'false');
+    }
+    btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        overlay.classList.toggle('show', open);
+        btn.textContent = open ? '\u2715' : '\u2630';
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    overlay.addEventListener('click', closeMenu);
+    nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeMenu); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+});
